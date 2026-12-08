@@ -94,25 +94,6 @@ export function createMockHorizonServer(options: MockHorizonServerOptions = {}) 
 
   return {
     serverURL: new URL('https://mock-horizon.stellar.org'),
-    loadAccount: async (accountId: string) => ({
-      id: accountId,
-      accountId: () => accountId,
-      sequenceNumber: () => sequenceNumber,
-      sequence: sequenceNumber,
-      balances: [
-        {
-          asset_type: 'native',
-          balance: balanceXLM,
-        },
-      ],
-      incrementSequenceNumber: () => { },
-    }),
-    submitTransaction: async () => ({
-      hash: txHash,
-      successful: true,
-      ledger: 12345,
-    }),
-    fetchBaseFee: async () => baseFee,
     loadAccount: async (accountId: string) => {
       checkError();
       return {

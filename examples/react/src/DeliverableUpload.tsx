@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
-import { IPFSStorage } from '@trustflow/sdk';
-import { useDeliverableUpload } from '@trustflow/sdk/react';
+import { IPFSStorage } from 'escrowflow-sdk';
+import { useDeliverableUpload } from 'escrowflow-sdk/react';
 
 const apiUrl = import.meta.env.VITE_TRUSTFLOW_API_URL ?? 'http://localhost:3000';
 const ipfsApiUrl = import.meta.env.VITE_IPFS_API_URL;

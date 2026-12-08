@@ -1,7 +1,7 @@
 {
-  "name": "@trustflow/sdk",
+  "name": "escrowflow-sdk",
   "version": "0.2.1",
-  "description": "SDK to interact with TrustFlow Protocol contracts.",
+  "description": "EscrowFlow SDK — TypeScript and React SDK for Stellar Soroban escrow workflows.",
   "type": "commonjs",
   "main": "./dist/index.js",
   "module": "./dist/index.mjs",
@@ -59,16 +59,16 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/trustflow-protocol/trustflow-sdk.git"
+    "url": "git+https://github.com/Buildwithlevo/escrowflow-sdk.git"
   },
   "bugs": {
-    "url": "https://github.com/trustflow-protocol/trustflow-sdk/issues"
+    "url": "https://github.com/Buildwithlevo/escrowflow-sdk/issues"
   },
-  "homepage": "https://github.com/trustflow-protocol/trustflow-sdk#readme",
+  "homepage": "https://github.com/Buildwithlevo/escrowflow-sdk#readme",
   "keywords": [
     "stellar",
     "soroban",
-    "trustflow",
+    "escrowflow",
     "escrow",
     "smart-contracts",
     "blockchain",
@@ -76,7 +76,7 @@
     "typescript",
     "react"
   ],
-  "author": "TrustFlow Protocol",
+  "author": "TrustFlow Protocol & EscrowFlow Contributors",
   "engines": {
     "node": ">=20"
   },
